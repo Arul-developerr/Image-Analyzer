@@ -12,3 +12,4 @@ An interactive React + Tailwind CSS web app for an image-based memory game.
 ## How to run locally
 1. `npm install`
 2. `npm run dev`
+3. .......
