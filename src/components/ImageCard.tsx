@@ -1,5 +1,5 @@
 import React from 'react';
-import { MemoryCard } from '../types';
+import type { MemoryCard } from '../types';
 
 interface ImageCardProps {
   card: MemoryCard;

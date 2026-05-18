@@ -1,5 +1,5 @@
 import React, { createContext, useContext, useReducer, useEffect, useCallback } from 'react';
-import { AppData, AppSettings, AppView, ImageItem, LeaderboardEntry } from '../types';
+import type { AppData, AppSettings, AppView, ImageItem, LeaderboardEntry } from '../types';
 import {
   loadAppData, saveAppData, addImage, removeImage,
   addLeaderboardEntry, updateSettings

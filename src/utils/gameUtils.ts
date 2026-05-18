@@ -1,4 +1,4 @@
-import { Difficulty, MemoryCard, ImageItem } from '../types';
+import type { Difficulty, MemoryCard, ImageItem } from '../types';
 
 export function shuffleArray<T>(arr: T[]): T[] {
   const copy = [...arr];

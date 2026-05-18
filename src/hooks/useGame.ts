@@ -1,5 +1,5 @@
 import { useState, useCallback, useEffect, useRef } from 'react';
-import { GameState, Difficulty, ImageItem, DIFFICULTY_CONFIG } from '../types';
+import { DIFFICULTY_CONFIG, type GameState, type Difficulty, type ImageItem } from '../types';
 import { buildCards, calculateScore } from '../utils/gameUtils';
 
 const INITIAL_STATE: GameState = {

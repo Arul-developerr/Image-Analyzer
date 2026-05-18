@@ -1,4 +1,3 @@
-import React from 'react';
 import './index.css';
 import { AppProvider, useAppContext } from './context/AppContext';
 import { Navbar } from './components/Navbar';
@@ -9,7 +8,7 @@ import { Leaderboard } from './components/Leaderboard';
 import { Settings } from './components/Settings';
 
 function AppShell() {
-  const { state, setView, addImage, removeImage, updateSettings, addLeaderboardEntry, importData, clearLeaderboard } = useAppContext();
+  const { state, setView, addImage, removeImage, updateSettings, importData, clearLeaderboard } = useAppContext();
 
   const renderView = () => {
     switch (state.currentView) {

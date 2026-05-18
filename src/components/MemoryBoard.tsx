@@ -1,5 +1,5 @@
 import React from 'react';
-import { GameState, DIFFICULTY_CONFIG } from '../types';
+import { DIFFICULTY_CONFIG, type GameState } from '../types';
 import { ImageCard } from './ImageCard';
 import { formatTime } from '../utils/gameUtils';
 

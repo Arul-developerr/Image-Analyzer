@@ -2,7 +2,7 @@ import React, { useState } from 'react';
 import { useAppContext } from '../context/AppContext';
 import { useGame } from '../hooks/useGame';
 import { MemoryBoard } from '../components/MemoryBoard';
-import { Difficulty, DIFFICULTY_CONFIG } from '../types';
+import { DIFFICULTY_CONFIG, type Difficulty } from '../types';
 import { generateId, formatTime } from '../utils/gameUtils';
 
 export const GameView: React.FC = () => {

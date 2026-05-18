@@ -1,4 +1,4 @@
-import { AppData, AppSettings, DEFAULT_SETTINGS, ImageItem, LeaderboardEntry } from '../types';
+import { DEFAULT_SETTINGS, type AppData, type AppSettings, type ImageItem, type LeaderboardEntry } from '../types';
 
 const STORAGE_KEY = 'memory_app_data';
 

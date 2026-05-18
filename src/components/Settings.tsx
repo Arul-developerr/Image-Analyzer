@@ -1,7 +1,7 @@
 import React from 'react';
-import { AppSettings, Difficulty } from '../types';
+import type { AppSettings, Difficulty } from '../types';
 import { exportData, importData } from '../utils/storage';
-import { AppData } from '../types';
+import type { AppData } from '../types';
 
 interface SettingsProps {
   settings: AppSettings;

@@ -1,5 +1,5 @@
 import React, { useState, useRef } from 'react';
-import { ImageItem } from '../types';
+import type { ImageItem } from '../types';
 import { generateId, fileToDataUrl, validateImageUrl } from '../utils/gameUtils';
 
 interface GalleryProps {

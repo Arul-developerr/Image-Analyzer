@@ -1,5 +1,5 @@
 import React from 'react';
-import { LeaderboardEntry, Difficulty } from '../types';
+import type { LeaderboardEntry, Difficulty } from '../types';
 import { formatTime } from '../utils/gameUtils';
 
 interface LeaderboardProps {

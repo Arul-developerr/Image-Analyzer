@@ -1,5 +1,5 @@
 import React from 'react';
-import { AppView } from '../types';
+import type { AppView } from '../types';
 
 interface NavbarProps {
   currentView: AppView;
